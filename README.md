@@ -23,7 +23,7 @@
 
 - 🎓 Pursuing a **Double Degree** between **CentraleSupélec** (France, BRAFITEC Excellence Scholar) and the **Federal University of Rio Grande do Sul — UFRGS** (Brazil, GPA 3.927/4.0).
 - 🧠 **Core Focus:** Software Engineering & System Architecture, Applied AI & Deterministic Engines, Predictive Modeling (ML/Quant), and Low-Level / Safety-Critical Systems (C/C++ & Formal Verification).
-- 🏆 **Recent Highlights:** Selected for **GSK × START Hack League Zurich 2026** (ETH Entrepreneur Club, 49 participants), **1st Place Winner** at CStudio Game Jam 2026 (20+ teams), and **Top 10 Finalist** at the Airbus & IBM Hackathon.
+- 🏆 **Highlights:** Selected among **100+ builders** for **GSK × START Hack League Zürich 2026** (START Global & ETH Entrepreneur's Club), **1st Place Winner** at CStudio Game Jam 2026 (20+ teams), and **Top 10 Finalist** at the Airbus & IBM Hackathon 2026.
 - 🌍 Based in the Paris Area, France. Fluent in English (C1), French (C1), and Portuguese (Native).
 - 📫 Reach me at [**contact@pllima.com**](mailto:contact@pllima.com)
 
@@ -64,7 +64,7 @@
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| [**VaccTracker**](https://github.com/4rturB4nd31r4/VaccTracker) | Zero-persistence Swiss pharmacy vaccination decision-support platform built in 36h for **GSK × ETH Entrepreneur Club (Zurich)**. Deterministic engine across 26 cantons (208 SHA-256-verified rules, 40.82 ms median latency), isolated Vision OCR, and 208 passing Vitest tests. | `Next.js`, `TypeScript`, `OpenAI API`, `Vitest` |
+| [**VaccTracker**](https://github.com/4rturB4nd31r4/VaccTracker) | Zero-persistence Swiss pharmacy vaccination decision-support platform built in 36h for **GSK × START Hack League Zürich 2026** (START Global & ETH Entrepreneur's Club, 100+ builders). Deterministic engine across 26 cantons (208 SHA-256-verified rules, 40.82 ms median latency), isolated Vision OCR, and 208 passing Vitest tests. | `Next.js`, `TypeScript`, `OpenAI API`, `Vitest` |
 | [**Metropolis Metro Signaling**](https://github.com/PLLima/metropolis-metro-signaling) | SIL 4 / CENELEC EN 50128 railway interlocking system built with **Prover Technology**. Achieved 100% formal mathematical verification across 12 safety invariants and distributed multi-station MQTT simulation. | `Formal Verification`, `PiSPEC 3.0`, `MQTT`, `Python` |
 | **Predictive Maintenance** | Calibrated aircraft corrosion risk pipeline using XGBoost, Platt scaling, and Isotonic regression (**Airbus & IBM Hackathon 2026 — Top 10 Finalist**, 0.18266 Brier Score). | `Python`, `XGBoost`, `Scikit-Learn` |
 | [**UK Energy Forecasting**](https://github.com/baunilhamarga/ei-climat) | End-to-end time-series ML pipeline and Streamlit dashboard built with **EDF**, evaluating 12+ models to reach a 0.0082 validation RMSE over 4,000+ rows. | `Python`, `XGBoost`, `AutoGluon`, `Streamlit` |
